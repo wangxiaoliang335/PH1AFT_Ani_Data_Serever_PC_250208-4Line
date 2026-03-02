@@ -1,0 +1,52 @@
+## Build output / binaries
+/bin/
+/x64/
+/DataServer/bin/
+/DataServer/Data/
+/DataServer/UltraVNC_1_2_09_X86_Setup.exe
+/DataServer.zip
+
+## OpenCV prebuilt binaries and build tree
+/opencv/build/
+
+## Visual Studio files
+/.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.db
+*.VC.opendb
+
+## Intermediate build files
+*.obj
+*.pch
+*.pdb
+*.idb
+*.ipdb
+*.iobj
+*.ilk
+*.tlog
+*.lastbuildstate
+*.log
+
+## Other temporary / backup files
+*.tmp
+*.log
+*.bak
+~$*
+*.temp
+
+## System-specific
+_SYSTEM_UNLOADER_/
+
+## Documents / office files (可按需调整)
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+
